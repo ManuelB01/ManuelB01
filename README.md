@@ -7,7 +7,7 @@
 - Estudiante de 1° año de Ingeniería de Sistemas y Computación (https://fisc.utp.ac.pa/) de la https://utp.ac.pa/
 - Autodidacta y apasionado por multiples temas
   
-<br> <p align="center"> **Lenguajes de Programación**:
+**Lenguajes de Programación**:
   <img width="22" height="22" alt="png-clipart-computer-icons-source-code-software-developer-computer-programming-computer-software-software-ico-angle-logo" src="https://github.com/user-attachments/assets/fcba8ec8-9572-4760-ac0a-7eefe70d6b8d" />
 
 ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
