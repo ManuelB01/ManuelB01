@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center"><b> ¡Hola! Soy Manuel Barrios 🤍💚💜💙 </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-<!--
-**ManuelB01/ManuelB01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="1344" height="756" alt="f41f326a-31f1-4b2c-a9a4-f6ff1ef0dfa9" src="https://github.com/user-attachments/assets/a1d4c645-818d-49e9-bae3-ed6aeb43e812" />
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Estudiante de 1° año de Ingeniería de Sistemas y Computación 
+- Autodidacta y apasionado por multiples temas
+- Currently learning Web Development by Self
+- Personal website [link](https://www.0xabdulkhalid.ml)
+- I’m currently open for an Intern or a new job opportunity, this is [my resume](https://read.cv/0xabdulkhalid)
+
+<br><br>
