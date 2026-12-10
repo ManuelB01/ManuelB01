@@ -10,8 +10,7 @@
 <br>
 
 <p align="center">
-**Lenguajes de Programación**: <img width="25" height="25" alt="59118" src="https://github.com/user-attachments/assets/55524925-808c-4c73-ac99-641cf6594bdf" />
-
+**Lenguajes de Programación**: <img width="24" height="24" alt="png-clipart-computer-icons-source-code-software-developer-computer-programming-computer-software-software-ico-angle-logo" src="https://github.com/user-attachments/assets/fcba8ec8-9572-4760-ac0a-7eefe70d6b8d" />
 
 
   ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
