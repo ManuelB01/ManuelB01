@@ -1,8 +1,11 @@
 <h1 align="center"><b> ¡Hola! Soy Manuel Barrios 🤍💚💜💙 </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<img aling="center" width="900" height="550" alt="Blue Simple Animated Illustration Computer Part Quiz Presentation" src="https://github.com/user-attachments/assets/c4c554bc-9b67-4119-b986-1de348907d2e" /> 
+
+
 
 <br> **Sobre Mí:**
 
-- Estudiante de 1° año de Ingeniería de Sistemas y Computación (https://fisc.utp.ac.pa/) de la https://utp.ac.pa/
+- Estudiante de 1° año de Ingeniería de Sistemas y Computación https://fisc.utp.ac.pa/ - https://utp.ac.pa/
 - Autodidacta y apasionado por multiples temas
 - Aprendizaje y mejora continúa
   
