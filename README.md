@@ -11,7 +11,8 @@
 
 <p align="center">
 
-- **Lenguajes de Programación**:
+- **Lenguajes de Programación**:<img width="35" height="35" alt="59118" src="https://github.com/user-attachments/assets/fdfdd80e-c021-4180-8d75-31bb3a9ec6d1" />
+
   
   ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
   ![C](https://img.shields.io/badge/C%20-%232370ED.svg?style=for-the-badge&logo=c&logoColor=white)
