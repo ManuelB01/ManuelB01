@@ -1,5 +1,6 @@
 <h1 align="center"><b> ¡Hola! Soy Manuel Barrios 🤍💚💜💙 </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<img aling="center" width="900" height="550" alt="Blue Simple Animated Illustration Computer Part Quiz Presentation" src="https://github.com/user-attachments/assets/c4c554bc-9b67-4119-b986-1de348907d2e" /> 
+<img aling="center" <img width="1152" height="648" alt="Blue Simple Animated Illustration Computer Part Quiz Presentation" src="https://github.com/user-attachments/assets/a87afefe-6cf7-495f-a6b5-51dcecc9402a" />
+
 
 
 
